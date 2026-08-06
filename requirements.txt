@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+jupyter
+yfinance
+pandas-ta
+
+# Descomente quando formos rodar no Windows (desktop), para conectar ao MT5:
+# MetaTrader5
